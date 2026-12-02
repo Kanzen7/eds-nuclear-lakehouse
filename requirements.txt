@@ -1,0 +1,10 @@
+pandas
+pdfplumber
+reportlab
+SQLAlchemy>=2.0
+psycopg2-binary
+python-dotenv
+streamlit>=1.38
+plotly
+pytest
+pycountry
